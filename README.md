@@ -18,4 +18,4 @@ Aspiring **QA Engineer | Software Tester** passionate about finding bugs, ensuri
 
 💬 Ask me about Manual Testing, SDLC, STLC, Test Case Design, Bug Life Cycle, Jira, and Playwright.
 
-👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋
+👋👋👋
